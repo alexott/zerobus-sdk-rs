@@ -20,6 +20,10 @@ mod landing_zone;
 mod offset_generator;
 mod stream_configuration;
 
+// C FFI module - only compiled when 'ffi' feature is enabled
+#[cfg(feature = "ffi")]
+pub mod ffi;
+
 use std::collections::HashMap;
 use std::fmt::Debug;
 use std::future::Future;
